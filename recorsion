@@ -1,0 +1,66 @@
+def name(num):
+    if num==0:
+        #basecase
+        return None
+    else:
+        #recursive case
+        print("sami")
+        num=num-1
+        name(num)
+name(32)
+#counting the numbers
+def count(numero):
+    if numero==0:
+        return None
+    else:
+        numero=numero-1
+        print(numero)
+        count(numero)
+        
+count(51)
+
+
+
+def count(numero1):
+    
+    if numero1==0:
+        return None
+    else:
+        numero1=numero1-1
+        count(numero1)
+        print(numero1)
+        
+count(16)
+
+
+def sum(n):
+
+    if n==0:
+        return 0
+    else:
+        return n +sum(n-1)
+
+kjg=sum(24)
+print(kjg)
+
+
+def times(n):
+    if n==1:
+        return 1
+        
+    else:
+        
+        return n*times(n-1)
+starter=times(12)
+print(starter)
+
+def pwr(a,b):
+    if b==0:
+        return 1
+    else:
+        return a*pwr(a,b-1)
+
+
+
+qwer=pwr(a=4,b=6)
+print(qwer)
